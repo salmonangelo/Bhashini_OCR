@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Caches and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data and large files
+datasets/
+datasets_processed/
+
+# Trained Models / Weights
+models/
+*.pth
+*.pt
+*.h5
+*.bin
+*.onnx
+
+# Outputs and logs
+outputs/
+*.log
+
+# IDEs
+.vscode/
+.idea/
